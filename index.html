@@ -8,14 +8,27 @@
   body{font-family:system-ui,sans-serif;max-width:34rem;margin:3rem auto;padding:0 1.25rem;line-height:1.55;color:#1d1d1f}
   h1{font-size:1.5rem}
   .note{font-size:.85rem;color:#666}
+  .box{border:1px solid #e3ddf7;background:#f7f5fd;border-radius:12px;padding:.4rem 1.1rem 1rem;margin:1.5rem 0}
+  .box h2{font-size:1rem;color:#4b2aad}
+  table{border-collapse:collapse;width:100%;font-size:.9rem}
+  td{padding:.35rem .5rem .35rem 0;border-top:1px solid #e3ddf7;vertical-align:top}
+  body{padding-bottom:7rem}
 </style>
 </head>
 <body>
 <h1>Motor claims voice assistant</h1>
 <p>Press the call button, allow the microphone, and speak in English or Hindi. You can report a new claim or check an existing one.</p>
 <p>Use headphones if you can.</p>
+<div class="box">
+<h2>Test policies (made-up data)</h2>
+<table>
+<tr><td>POL-100102<br>born 3 Sep 1987</td><td>Ask "Where is my claim?"</td></tr>
+<tr><td>POL-100101<br>born 22 May 1980</td><td>Report a new accident</td></tr>
+<tr><td>POL-100105<br>born 3 Mar 1969</td><td>A lapsed policy</td></tr>
+</table>
+</div>
 <p class="note">Student case study for Mesa School of Business. Mock data only. Not affiliated with or endorsed by Acko. Do not share real personal details.</p>
-<bolna-widget agent-id="c9aca9b7-14b1-49fc-a004-8ac77a62d144" public-key="pk_020e0320456a166fb71e2d31a7d7846e" variant="pill"></bolna-widget>
+<bolna-widget agent-id="c9aca9b7-14b1-49fc-a004-8ac77a62d144" public-key="pk_020e0320456a166fb71e2d31a7d7846e" variant="pill" position="bottom-center" color="#5b33d6" heading="Talk to claims assistant" subheading="English or Hindi"></bolna-widget>
 <script src="https://cdn.jsdelivr.net/gh/bolna-ai/web-call@v3.2.0/dist/bolna-widget.min.js" async></script>
 </body>
 </html>
